@@ -1,0 +1,33 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5433/product_db
+    username: user
+    password: password
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+      properties:
+          hibernate:
+            dialect: org.hibernate.dialect.PostgreSQLDialect
+    show-sql: true
+eureka:
+  client:
+    service-url:
+      default-zone: http://localhost:8761/eureka/
+logging:
+  level:
+    root: INFO
+    com.ichoccata.microservices: WARN
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level --- [%thread] %logger{36} : %msg%n"
+  file:
+    name: logs/product-microservice.log
+    max-size: 10MB
+    max-history: 30
+security:
+  crypto:
+    password: miPasswordSuperSecreto
+    salt: 5c0744940b5c369b
+server:
+  port: 8099
