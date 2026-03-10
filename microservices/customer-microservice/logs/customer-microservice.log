@@ -1,0 +1,298 @@
+2026-02-27T15:44:22.823-05:00  INFO 20040 --- [customer-microservice] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-02-27T15:44:22.856-05:00  INFO 20040 --- [customer-microservice] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=customer-microservice, profiles=[default], label=null, version=null, state=null
+2026-02-27T15:44:22.927-05:00  INFO 20040 --- [customer-microservice] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-27T15:44:23.017-05:00  INFO 20040 --- [customer-microservice] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-02-27T15:44:28.266-05:00  INFO 20040 --- [customer-microservice] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-27T15:44:28.937-05:00  INFO 20040 --- [customer-microservice] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 622 ms. Found 1 JPA repository interface.
+2026-02-27T15:44:29.824-05:00  INFO 20040 --- [customer-microservice] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=4342033e-6aa1-3184-8c7b-999f79a0d609
+2026-02-27T15:44:32.341-05:00  INFO 20040 --- [customer-microservice] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8091 (http)
+2026-02-27T15:44:32.412-05:00  INFO 20040 --- [customer-microservice] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-27T15:44:32.432-05:00  INFO 20040 --- [customer-microservice] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-02-27T15:44:32.894-05:00  INFO 20040 --- [customer-microservice] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-27T15:44:32.913-05:00  INFO 20040 --- [customer-microservice] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 9805 ms
+2026-02-27T15:44:35.888-05:00  INFO 20040 --- [customer-microservice] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-27T15:44:36.933-05:00  INFO 20040 --- [customer-microservice] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.42.Final
+2026-02-27T15:44:37.031-05:00  INFO 20040 --- [customer-microservice] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-27T15:44:37.787-05:00  INFO 20040 --- [customer-microservice] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-27T15:44:37.882-05:00  INFO 20040 --- [customer-microservice] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-27T15:44:39.279-05:00  INFO 20040 --- [customer-microservice] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@444885dc
+2026-02-27T15:44:39.284-05:00  INFO 20040 --- [customer-microservice] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-27T15:44:40.260-05:00  INFO 20040 --- [customer-microservice] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 15.1
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-27T15:44:44.099-05:00  INFO 20040 --- [customer-microservice] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-27T15:44:44.470-05:00  INFO 20040 --- [customer-microservice] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T15:44:46.307-05:00  WARN 20040 --- [customer-microservice] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-27T15:44:47.954-05:00  INFO 20040 --- [customer-microservice] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-02-27T15:44:50.408-05:00  INFO 20040 --- [customer-microservice] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-02-27T15:44:50.682-05:00  WARN 20040 --- [customer-microservice] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-02-27T15:44:51.105-05:00  INFO 20040 --- [customer-microservice] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-02-27T15:44:51.210-05:00  INFO 20040 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-02-27T15:44:51.222-05:00  INFO 20040 --- [customer-microservice] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-02-27T15:44:51.249-05:00  INFO 20040 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-02-27T15:44:51.252-05:00  INFO 20040 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-02-27T15:44:51.256-05:00  INFO 20040 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-02-27T15:44:51.257-05:00  INFO 20040 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-02-27T15:44:51.257-05:00  INFO 20040 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-02-27T15:44:51.258-05:00  INFO 20040 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-02-27T15:44:51.258-05:00  INFO 20040 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-02-27T15:44:51.857-05:00  INFO 20040 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-02-27T15:44:51.862-05:00  INFO 20040 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-02-27T15:44:51.867-05:00  INFO 20040 --- [customer-microservice] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-02-27T15:44:51.872-05:00  INFO 20040 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1772225091870 with initial instances count: 0
+2026-02-27T15:44:51.930-05:00  INFO 20040 --- [customer-microservice] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application CUSTOMER-MICROSERVICE with eureka with status UP
+2026-02-27T15:44:51.941-05:00  INFO 20040 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1772225091941, current=UP, previous=STARTING]
+2026-02-27T15:44:51.951-05:00  INFO 20040 --- [customer-microservice] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_CUSTOMER-MICROSERVICE/DESKTOP-29P2GRE:customer-microservice:8091: registering service...
+2026-02-27T15:44:52.026-05:00  INFO 20040 --- [customer-microservice] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8091 (http) with context path '/'
+2026-02-27T15:44:52.028-05:00  INFO 20040 --- [customer-microservice] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8091
+2026-02-27T15:44:52.077-05:00  INFO 20040 --- [customer-microservice] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_CUSTOMER-MICROSERVICE/DESKTOP-29P2GRE:customer-microservice:8091 - registration status: 204
+2026-02-27T15:45:12.779-05:00  INFO 20040 --- [customer-microservice] [http-nio-8091-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-27T15:45:12.783-05:00  INFO 20040 --- [customer-microservice] [http-nio-8091-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-02-27T15:45:12.789-05:00  INFO 20040 --- [customer-microservice] [http-nio-8091-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 6 ms
+2026-02-27T15:45:21.875-05:00  INFO 20040 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-02-27T15:45:21.876-05:00  INFO 20040 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-02-27T15:45:21.876-05:00  INFO 20040 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-02-27T15:45:21.877-05:00  INFO 20040 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-02-27T15:45:21.877-05:00  INFO 20040 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-02-27T15:45:21.877-05:00  INFO 20040 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2026-02-27T15:45:21.877-05:00  INFO 20040 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-02-27T15:45:21.904-05:00  INFO 20040 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-02-27T15:50:55.630-05:00  INFO 19272 --- [customer-microservice] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-02-27T15:50:55.696-05:00  INFO 19272 --- [customer-microservice] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=customer-microservice, profiles=[default], label=null, version=null, state=null
+2026-02-27T15:50:55.712-05:00  INFO 19272 --- [customer-microservice] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-27T15:50:55.726-05:00  INFO 19272 --- [customer-microservice] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-02-27T15:50:59.366-05:00  INFO 19272 --- [customer-microservice] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-27T15:50:59.891-05:00  INFO 19272 --- [customer-microservice] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 486 ms. Found 1 JPA repository interface.
+2026-02-27T15:51:00.998-05:00  INFO 19272 --- [customer-microservice] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=4342033e-6aa1-3184-8c7b-999f79a0d609
+2026-02-27T15:51:08.423-05:00  INFO 19272 --- [customer-microservice] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8091 (http)
+2026-02-27T15:51:08.864-05:00  INFO 19272 --- [customer-microservice] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-27T15:51:08.918-05:00  INFO 19272 --- [customer-microservice] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-02-27T15:51:10.246-05:00  INFO 19272 --- [customer-microservice] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-27T15:51:10.285-05:00  INFO 19272 --- [customer-microservice] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 14349 ms
+2026-02-27T15:51:23.665-05:00  INFO 19272 --- [customer-microservice] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-27T15:51:24.018-05:00  INFO 19272 --- [customer-microservice] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.42.Final
+2026-02-27T15:51:24.161-05:00  INFO 19272 --- [customer-microservice] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-27T15:51:27.470-05:00  INFO 19272 --- [customer-microservice] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-27T15:51:27.700-05:00  INFO 19272 --- [customer-microservice] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-27T15:51:29.723-05:00  INFO 19272 --- [customer-microservice] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@52f3e054
+2026-02-27T15:51:29.731-05:00  INFO 19272 --- [customer-microservice] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-27T15:51:30.309-05:00  INFO 19272 --- [customer-microservice] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 15.1
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-27T15:51:33.992-05:00  INFO 19272 --- [customer-microservice] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-27T15:51:35.209-05:00  INFO 19272 --- [customer-microservice] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T15:51:37.304-05:00  WARN 19272 --- [customer-microservice] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-27T15:51:39.128-05:00  INFO 19272 --- [customer-microservice] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-02-27T15:51:40.828-05:00  INFO 19272 --- [customer-microservice] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-02-27T15:51:41.063-05:00  WARN 19272 --- [customer-microservice] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-02-27T15:51:41.261-05:00  INFO 19272 --- [customer-microservice] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-02-27T15:51:41.343-05:00  INFO 19272 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-02-27T15:51:41.357-05:00  INFO 19272 --- [customer-microservice] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-02-27T15:51:41.411-05:00  INFO 19272 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-02-27T15:51:41.423-05:00  INFO 19272 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-02-27T15:51:41.425-05:00  INFO 19272 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-02-27T15:51:41.435-05:00  INFO 19272 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-02-27T15:51:41.440-05:00  INFO 19272 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-02-27T15:51:41.443-05:00  INFO 19272 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-02-27T15:51:41.447-05:00  INFO 19272 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-02-27T15:51:42.906-05:00  INFO 19272 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-02-27T15:51:42.911-05:00  INFO 19272 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-02-27T15:51:42.920-05:00  INFO 19272 --- [customer-microservice] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-02-27T15:51:42.928-05:00  INFO 19272 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1772225502927 with initial instances count: 0
+2026-02-27T15:51:42.959-05:00  INFO 19272 --- [customer-microservice] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application CUSTOMER-MICROSERVICE with eureka with status UP
+2026-02-27T15:51:43.050-05:00  INFO 19272 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1772225503050, current=UP, previous=STARTING]
+2026-02-27T15:51:43.110-05:00  INFO 19272 --- [customer-microservice] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_CUSTOMER-MICROSERVICE/DESKTOP-29P2GRE:customer-microservice:8091: registering service...
+2026-02-27T15:51:43.202-05:00  INFO 19272 --- [customer-microservice] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8091 (http) with context path '/'
+2026-02-27T15:51:43.276-05:00  INFO 19272 --- [customer-microservice] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8091
+2026-02-27T15:51:43.570-05:00  INFO 19272 --- [customer-microservice] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_CUSTOMER-MICROSERVICE/DESKTOP-29P2GRE:customer-microservice:8091 - registration status: 204
+2026-02-27T15:52:12.981-05:00  INFO 19272 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-02-27T15:52:13.220-05:00  INFO 19272 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-02-27T15:52:13.241-05:00  INFO 19272 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-02-27T15:52:13.253-05:00  INFO 19272 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-02-27T15:52:13.281-05:00  INFO 19272 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-02-27T15:52:13.318-05:00  INFO 19272 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2026-02-27T15:52:13.330-05:00  INFO 19272 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-02-27T15:52:13.390-05:00  INFO 19272 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-02-27T22:42:01.374-05:00  INFO 19620 --- [customer-microservice] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-02-27T22:42:01.380-05:00  INFO 19620 --- [customer-microservice] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=customer-microservice, profiles=[default], label=null, version=null, state=null
+2026-02-27T22:42:01.384-05:00  INFO 19620 --- [customer-microservice] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-27T22:42:01.388-05:00  INFO 19620 --- [customer-microservice] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-02-27T22:42:04.249-05:00  INFO 19620 --- [customer-microservice] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-27T22:42:04.637-05:00  INFO 19620 --- [customer-microservice] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 358 ms. Found 1 JPA repository interface.
+2026-02-27T22:42:05.258-05:00  INFO 19620 --- [customer-microservice] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=4342033e-6aa1-3184-8c7b-999f79a0d609
+2026-02-27T22:42:06.526-05:00  INFO 19620 --- [customer-microservice] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8091 (http)
+2026-02-27T22:42:06.558-05:00  INFO 19620 --- [customer-microservice] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-27T22:42:06.558-05:00  INFO 19620 --- [customer-microservice] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-02-27T22:42:06.706-05:00  INFO 19620 --- [customer-microservice] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-27T22:42:06.706-05:00  INFO 19620 --- [customer-microservice] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 5314 ms
+2026-02-27T22:42:07.716-05:00  INFO 19620 --- [customer-microservice] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-27T22:42:08.022-05:00  INFO 19620 --- [customer-microservice] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.42.Final
+2026-02-27T22:42:08.162-05:00  INFO 19620 --- [customer-microservice] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-27T22:42:09.408-05:00  INFO 19620 --- [customer-microservice] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-27T22:42:09.504-05:00  INFO 19620 --- [customer-microservice] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-27T22:42:10.048-05:00  INFO 19620 --- [customer-microservice] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@eb4b7ef
+2026-02-27T22:42:10.053-05:00  INFO 19620 --- [customer-microservice] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-27T22:42:10.422-05:00  INFO 19620 --- [customer-microservice] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 15.1
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-27T22:42:13.034-05:00  INFO 19620 --- [customer-microservice] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-27T22:42:13.951-05:00  INFO 19620 --- [customer-microservice] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T22:42:15.478-05:00  WARN 19620 --- [customer-microservice] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-27T22:42:17.169-05:00  WARN 19620 --- [customer-microservice] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-02-27T22:42:19.097-05:00  INFO 19620 --- [customer-microservice] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-02-27T22:42:19.527-05:00  WARN 19620 --- [customer-microservice] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-02-27T22:42:19.828-05:00  INFO 19620 --- [customer-microservice] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-02-27T22:42:20.194-05:00  INFO 19620 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-02-27T22:42:20.244-05:00  INFO 19620 --- [customer-microservice] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-02-27T22:42:20.306-05:00  INFO 19620 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-02-27T22:42:20.348-05:00  INFO 19620 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-02-27T22:42:20.377-05:00  INFO 19620 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-02-27T22:42:20.411-05:00  INFO 19620 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-02-27T22:42:20.439-05:00  INFO 19620 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-02-27T22:42:20.533-05:00  INFO 19620 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-02-27T22:42:20.560-05:00  INFO 19620 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-02-27T22:42:26.154-05:00  INFO 19620 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-02-27T22:42:26.160-05:00  INFO 19620 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-02-27T22:42:26.175-05:00  INFO 19620 --- [customer-microservice] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-02-27T22:42:26.213-05:00  INFO 19620 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1772250146213 with initial instances count: 2
+2026-02-27T22:42:26.312-05:00  INFO 19620 --- [customer-microservice] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application CUSTOMER-MICROSERVICE with eureka with status UP
+2026-02-27T22:42:26.360-05:00  INFO 19620 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1772250146360, current=UP, previous=STARTING]
+2026-02-27T22:42:26.392-05:00  INFO 19620 --- [customer-microservice] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_CUSTOMER-MICROSERVICE/DESKTOP-29P2GRE:customer-microservice:8091: registering service...
+2026-02-27T22:42:26.534-05:00  INFO 19620 --- [customer-microservice] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8091 (http) with context path '/'
+2026-02-27T22:42:26.545-05:00  INFO 19620 --- [customer-microservice] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8091
+2026-02-27T22:42:26.678-05:00  INFO 19620 --- [customer-microservice] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_CUSTOMER-MICROSERVICE/DESKTOP-29P2GRE:customer-microservice:8091 - registration status: 204
+2026-02-27T22:43:13.334-05:00  INFO 19620 --- [customer-microservice] [http-nio-8091-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-27T22:43:13.380-05:00  INFO 19620 --- [customer-microservice] [http-nio-8091-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-02-27T22:43:13.572-05:00  INFO 19620 --- [customer-microservice] [http-nio-8091-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 12 ms
+2026-02-27T23:08:45.609-05:00  INFO 12012 --- [customer-microservice] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-02-27T23:08:45.624-05:00  INFO 12012 --- [customer-microservice] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=customer-microservice, profiles=[default], label=null, version=null, state=null
+2026-02-27T23:08:45.642-05:00  INFO 12012 --- [customer-microservice] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-27T23:08:45.656-05:00  INFO 12012 --- [customer-microservice] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-02-27T23:08:51.807-05:00  INFO 12012 --- [customer-microservice] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-27T23:08:52.445-05:00  INFO 12012 --- [customer-microservice] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 591 ms. Found 1 JPA repository interface.
+2026-02-27T23:08:53.905-05:00  INFO 12012 --- [customer-microservice] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=4342033e-6aa1-3184-8c7b-999f79a0d609
+2026-02-27T23:08:56.824-05:00  INFO 12012 --- [customer-microservice] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8091 (http)
+2026-02-27T23:08:57.024-05:00  INFO 12012 --- [customer-microservice] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-27T23:08:57.058-05:00  INFO 12012 --- [customer-microservice] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-02-27T23:08:57.376-05:00  INFO 12012 --- [customer-microservice] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-27T23:08:57.417-05:00  INFO 12012 --- [customer-microservice] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 11740 ms
+2026-02-27T23:08:58.350-05:00  INFO 12012 --- [customer-microservice] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-27T23:09:02.347-05:00  INFO 12012 --- [customer-microservice] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.42.Final
+2026-02-27T23:09:02.704-05:00  INFO 12012 --- [customer-microservice] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-27T23:09:03.921-05:00  INFO 12012 --- [customer-microservice] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-27T23:09:04.144-05:00  INFO 12012 --- [customer-microservice] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-27T23:09:05.257-05:00  INFO 12012 --- [customer-microservice] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@14f2d256
+2026-02-27T23:09:05.273-05:00  INFO 12012 --- [customer-microservice] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-27T23:09:05.858-05:00  INFO 12012 --- [customer-microservice] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 15.1
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-27T23:09:09.842-05:00  INFO 12012 --- [customer-microservice] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-27T23:09:10.551-05:00  INFO 12012 --- [customer-microservice] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T23:09:13.781-05:00  WARN 12012 --- [customer-microservice] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-27T23:09:16.930-05:00  INFO 12012 --- [customer-microservice] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-02-27T23:09:19.453-05:00  INFO 12012 --- [customer-microservice] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-02-27T23:09:19.686-05:00  WARN 12012 --- [customer-microservice] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-02-27T23:09:19.882-05:00  INFO 12012 --- [customer-microservice] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-02-27T23:09:20.049-05:00  INFO 12012 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-02-27T23:09:20.066-05:00  INFO 12012 --- [customer-microservice] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-02-27T23:09:20.145-05:00  INFO 12012 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-02-27T23:09:20.149-05:00  INFO 12012 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-02-27T23:09:20.151-05:00  INFO 12012 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-02-27T23:09:20.153-05:00  INFO 12012 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-02-27T23:09:20.155-05:00  INFO 12012 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-02-27T23:09:20.156-05:00  INFO 12012 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-02-27T23:09:20.157-05:00  INFO 12012 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-02-27T23:09:21.681-05:00  INFO 12012 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-02-27T23:09:21.704-05:00  INFO 12012 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-02-27T23:09:21.709-05:00  INFO 12012 --- [customer-microservice] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-02-27T23:09:21.720-05:00  INFO 12012 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1772251761720 with initial instances count: 0
+2026-02-27T23:09:21.769-05:00  INFO 12012 --- [customer-microservice] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application CUSTOMER-MICROSERVICE with eureka with status UP
+2026-02-27T23:09:21.832-05:00  INFO 12012 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1772251761832, current=UP, previous=STARTING]
+2026-02-27T23:09:21.869-05:00  INFO 12012 --- [customer-microservice] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_CUSTOMER-MICROSERVICE/DESKTOP-29P2GRE:customer-microservice:8091: registering service...
+2026-02-27T23:09:22.249-05:00  INFO 12012 --- [customer-microservice] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8091 (http) with context path '/'
+2026-02-27T23:09:22.263-05:00  INFO 12012 --- [customer-microservice] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8091
+2026-02-27T23:09:22.604-05:00  INFO 12012 --- [customer-microservice] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_CUSTOMER-MICROSERVICE/DESKTOP-29P2GRE:customer-microservice:8091 - registration status: 204
+2026-02-27T23:09:51.779-05:00  INFO 12012 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-02-27T23:09:51.820-05:00  INFO 12012 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-02-27T23:09:51.841-05:00  INFO 12012 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-02-27T23:09:51.862-05:00  INFO 12012 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-02-27T23:09:51.877-05:00  INFO 12012 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-02-27T23:09:51.888-05:00  INFO 12012 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2026-02-27T23:09:51.893-05:00  INFO 12012 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-02-27T23:09:51.929-05:00  INFO 12012 --- [customer-microservice] [DiscoveryClient-CacheRefreshExecutor-%d] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-02-27T23:12:47.289-05:00  INFO 11712 --- [customer-microservice] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-02-27T23:12:47.335-05:00  INFO 11712 --- [customer-microservice] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=customer-microservice, profiles=[default], label=null, version=null, state=null
+2026-02-27T23:12:47.342-05:00  INFO 11712 --- [customer-microservice] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-27T23:12:47.343-05:00  INFO 11712 --- [customer-microservice] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-02-27T23:12:50.227-05:00  INFO 11712 --- [customer-microservice] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-27T23:12:50.723-05:00  INFO 11712 --- [customer-microservice] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 419 ms. Found 1 JPA repository interface.
+2026-02-27T23:12:51.597-05:00  INFO 11712 --- [customer-microservice] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=4342033e-6aa1-3184-8c7b-999f79a0d609
+2026-02-27T23:12:53.855-05:00  INFO 11712 --- [customer-microservice] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8091 (http)
+2026-02-27T23:12:53.950-05:00  INFO 11712 --- [customer-microservice] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-27T23:12:53.993-05:00  INFO 11712 --- [customer-microservice] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.52]
+2026-02-27T23:12:54.224-05:00  INFO 11712 --- [customer-microservice] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-27T23:12:54.227-05:00  INFO 11712 --- [customer-microservice] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 6881 ms
+2026-02-27T23:12:55.110-05:00  INFO 11712 --- [customer-microservice] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-27T23:12:57.092-05:00  INFO 11712 --- [customer-microservice] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.42.Final
+2026-02-27T23:12:57.241-05:00  INFO 11712 --- [customer-microservice] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-02-27T23:12:58.377-05:00  INFO 11712 --- [customer-microservice] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-27T23:12:58.587-05:00  INFO 11712 --- [customer-microservice] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-27T23:12:59.093-05:00  INFO 11712 --- [customer-microservice] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5867c651
+2026-02-27T23:12:59.099-05:00  INFO 11712 --- [customer-microservice] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-27T23:12:59.276-05:00  INFO 11712 --- [customer-microservice] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 15.1
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-27T23:13:01.892-05:00  INFO 11712 --- [customer-microservice] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-27T23:13:02.203-05:00  INFO 11712 --- [customer-microservice] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-27T23:13:03.402-05:00  WARN 11712 --- [customer-microservice] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-27T23:13:05.150-05:00  WARN 11712 --- [customer-microservice] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-02-27T23:13:06.859-05:00  INFO 11712 --- [customer-microservice] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-02-27T23:13:07.038-05:00  WARN 11712 --- [customer-microservice] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-02-27T23:13:07.218-05:00  INFO 11712 --- [customer-microservice] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-02-27T23:13:07.300-05:00  INFO 11712 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-02-27T23:13:07.311-05:00  INFO 11712 --- [customer-microservice] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-02-27T23:13:07.375-05:00  INFO 11712 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-02-27T23:13:07.379-05:00  INFO 11712 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-02-27T23:13:07.382-05:00  INFO 11712 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-02-27T23:13:07.384-05:00  INFO 11712 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-02-27T23:13:07.389-05:00  INFO 11712 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-02-27T23:13:07.393-05:00  INFO 11712 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-02-27T23:13:07.399-05:00  INFO 11712 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-02-27T23:13:08.483-05:00  INFO 11712 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-02-27T23:13:08.504-05:00  INFO 11712 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-02-27T23:13:08.516-05:00  INFO 11712 --- [customer-microservice] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-02-27T23:13:08.552-05:00  INFO 11712 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1772251988551 with initial instances count: 3
+2026-02-27T23:13:08.625-05:00  INFO 11712 --- [customer-microservice] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application CUSTOMER-MICROSERVICE with eureka with status UP
+2026-02-27T23:13:08.641-05:00  INFO 11712 --- [customer-microservice] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1772251988641, current=UP, previous=STARTING]
+2026-02-27T23:13:08.647-05:00  INFO 11712 --- [customer-microservice] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_CUSTOMER-MICROSERVICE/DESKTOP-29P2GRE:customer-microservice:8091: registering service...
+2026-02-27T23:13:08.762-05:00  INFO 11712 --- [customer-microservice] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8091 (http) with context path '/'
+2026-02-27T23:13:08.774-05:00  INFO 11712 --- [customer-microservice] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8091
+2026-02-27T23:13:08.854-05:00  INFO 11712 --- [customer-microservice] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_CUSTOMER-MICROSERVICE/DESKTOP-29P2GRE:customer-microservice:8091 - registration status: 204
+2026-02-27T23:14:13.488-05:00  INFO 11712 --- [customer-microservice] [http-nio-8091-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-27T23:14:13.637-05:00  INFO 11712 --- [customer-microservice] [http-nio-8091-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-02-27T23:14:13.801-05:00  INFO 11712 --- [customer-microservice] [http-nio-8091-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 95 ms
